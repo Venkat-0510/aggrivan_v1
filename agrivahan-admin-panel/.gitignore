@@ -1,0 +1,15 @@
+# Local configuration
+.env
+*.local
+
+# Dependencies
+node_modules/
+assets/vendor/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
